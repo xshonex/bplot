@@ -15,8 +15,8 @@
 
 按 CAD 版本下载对应压缩包：
 
-- `BPlot-v1.0.3-AutoCAD2020.zip`（AutoCAD 2020 及同代 R23.1）
-- `BPlot-v1.0.3-AutoCAD2018.zip`（AutoCAD 2018 及同代 R22.0）
+- `BPlot-v1.0.4-AutoCAD2020.zip`（AutoCAD 2020 及同代 R23.1）
+- `BPlot-v1.0.4-AutoCAD2018.zip`（AutoCAD 2018 及同代 R22.0）
 
 Release 页面同时提供 `SHA256.txt`，下载后可核对文件完整性。
 
@@ -42,7 +42,7 @@ Release 页面同时提供 `SHA256.txt`，下载后可核对文件完整性。
 - 图纸目录生成、PDF 合并、JPG/PNG 光栅导出、批量拆图、重名自动编号
 - 菜单栏「BP-批量打印」与 Ribbon 选项卡双入口
 - 检查更新：菜单「BP-批量打印 → 检查更新...」或功能区「设置相关 → 检查更新」（命令行 `BP_CHECK_UPDATE`），
-  有新版本直接打开下载页（不自动安装）
+  发现新版本自动下载并替换程序文件，重启 CAD 生效（不跳转浏览器；失败只提示原因）
 
 升级：把新包解压覆盖到原安装目录，再运行一次 `scripts\安装.bat`；`data` 目录（图框库与设置）保持不动。
 
@@ -61,6 +61,12 @@ Release 页面同时提供 `SHA256.txt`，下载后可核对文件完整性。
 本项目基于 MIT 协议开源项目 batchPrintZWCAD 改造，按 MIT 协议保留原项目版权声明，详见 [LICENSE](LICENSE) 与 [LICENSE-batchPrintZWCAD.txt](LICENSE-batchPrintZWCAD.txt)。功能对标仅指功能层面，未使用任何第三方商业软件的代码与素材。
 
 ## 版本历史
+
+### v1.0.4
+
+「检查更新」改为**自动更新**：发现新版本后自动下载对应 CAD 版本的发行包、解压并替换插件文件，
+重启 CAD 即生效；检测或安装失败只提示原因，不再打开浏览器跳转仓库。
+第一个支持自动更新的版本，从更早版本升级仍需手动装一次。
 
 ### v1.0.3
 
