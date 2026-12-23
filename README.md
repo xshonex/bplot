@@ -4,7 +4,7 @@
 
 本仓库只提供**发行版下载与使用说明**，不包含源码。
 
-**开发者：Lch　联系邮箱：xshonex@qq.com**
+**开发者：Lch　联系邮箱：450577669@qq.com**
 
 ## 下载
 
@@ -15,8 +15,8 @@
 
 按 CAD 版本下载对应压缩包：
 
-- `BPlot-v1.0.0-AutoCAD2020.zip`（AutoCAD 2020 及同代 R23.1）
-- `BPlot-v1.0.0-AutoCAD2018.zip`（AutoCAD 2018 及同代 R22.0）
+- `BPlot-v1.0.2-AutoCAD2020.zip`（AutoCAD 2020 及同代 R23.1）
+- `BPlot-v1.0.2-AutoCAD2018.zip`（AutoCAD 2018 及同代 R22.0）
 
 Release 页面同时提供 `SHA256.txt`，下载后可核对文件完整性。
 
@@ -41,6 +41,9 @@ Release 页面同时提供 `SHA256.txt`，下载后可核对文件完整性。
 - 图框信息库管理：录入、表格编辑、导入导出，覆盖 A0~A4 与加长图幅
 - 图纸目录生成、PDF 合并、JPG/PNG 光栅导出、批量拆图、重名自动编号
 - 菜单栏「BP-批量打印」与 Ribbon 选项卡双入口
+- 检查更新：「关于」对话框内一键比对最新发行版本，有新版本直接打开下载页（不自动安装）
+
+升级：把新包解压覆盖到原安装目录，再运行一次 `scripts\安装.bat`；`data` 目录（图框库与设置）保持不动。
 
 详细操作见 [docs/操作指南.md](docs/操作指南.md)。
 
@@ -54,9 +57,14 @@ Release 页面同时提供 `SHA256.txt`，下载后可核对文件完整性。
 
 ## 许可与署名
 
-本项目基于 MIT 协议开源项目 [batchPrintZWCAD](https://github.com/Edwardhehe/batchPrintZWCAD)（作者 lihao / 爱德华hehe）改造，按 MIT 协议保留原作者版权与署名，详见 [LICENSE](LICENSE) 与 [LICENSE-batchPrintZWCAD.txt](LICENSE-batchPrintZWCAD.txt)。功能对标仅指功能层面，未使用任何第三方商业软件的代码与素材。
+本项目基于 MIT 协议开源项目 batchPrintZWCAD 改造，按 MIT 协议保留原项目版权声明，详见 [LICENSE](LICENSE) 与 [LICENSE-batchPrintZWCAD.txt](LICENSE-batchPrintZWCAD.txt)。功能对标仅指功能层面，未使用任何第三方商业软件的代码与素材。
 
 ## 版本历史
+
+### v1.0.2
+
+新增「检查更新」；图框信息库管理界面去横向滚动条并改为自动换行；开发者信息统一为
+Lch（450577669@qq.com）；新增插件级异常兜底（崩溃日志写到 `data\Logs`），修复图框库管理窗口的稳定性隐患。
 
 ### v1.0.0
 
