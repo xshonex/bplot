@@ -1,4 +1,4 @@
-# BPLOT · AutoCAD 图纸批量打印插件
+﻿# BPLOT · AutoCAD 图纸批量打印插件
 
 对标「M-批打印」核心功能的 AutoCAD 批量打印插件，运行于 **AutoCAD 2020 / 2018（x64）**，单 DLL 加载，无需安装运行库。
 
@@ -15,8 +15,8 @@
 
 按 CAD 版本下载对应压缩包：
 
-- `BPlot-v1.0.4-AutoCAD2020.zip`（AutoCAD 2020 及同代 R23.1）
-- `BPlot-v1.0.4-AutoCAD2018.zip`（AutoCAD 2018 及同代 R22.0）
+- `BPlot-v1.0.5-AutoCAD2020.zip`（AutoCAD 2020 及同代 R23.1）
+- `BPlot-v1.0.5-AutoCAD2018.zip`（AutoCAD 2018 及同代 R22.0）
 
 Release 页面同时提供 `SHA256.txt`，下载后可核对文件完整性。
 
@@ -61,6 +61,13 @@ Release 页面同时提供 `SHA256.txt`，下载后可核对文件完整性。
 本项目基于 MIT 协议开源项目 batchPrintZWCAD 改造，按 MIT 协议保留原项目版权声明，详见 [LICENSE](LICENSE) 与 [LICENSE-batchPrintZWCAD.txt](LICENSE-batchPrintZWCAD.txt)。功能对标仅指功能层面，未使用任何第三方商业软件的代码与素材。
 
 ## 版本历史
+
+### v1.0.5
+
+排序设置从 2 种扩到 **9 种**：4 个起始角 ×（横排蛇形 / 竖排蛇形）+ 按拾取顺序；排序对话框上方 9 个格子
+鼠标移上去即切换（不用点左键），黑底预览用绿色走线、小人起点和红旗终点示意实际走图顺序，悬停预览区出现
+◀ ▶ 箭头，左键点击可在左右镜像的两种顺序间切换。批打窗口第 1 行把「清空清单」与「批打类型」互换；
+CTB 打印样式列表改为懒加载（展开下拉或出图前才枚举），并新增开窗耗时日志便于继续排查卡顿。
 
 ### v1.0.4
 
