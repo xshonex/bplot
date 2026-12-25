@@ -15,8 +15,8 @@
 
 按 CAD 版本下载对应压缩包：
 
-- `BPlot-v1.1.9-AutoCAD2020.zip`（AutoCAD 2020 及同代 R23.1）
-- `BPlot-v1.1.9-AutoCAD2018.zip`（AutoCAD 2018 及同代 R22.0）
+- `BPlot-v1.2.0-AutoCAD2020.zip`（AutoCAD 2020 及同代 R23.1）
+- `BPlot-v1.2.0-AutoCAD2018.zip`（AutoCAD 2018 及同代 R22.0）
 
 Release 页面同时提供 `SHA256.txt`，下载后可核对文件完整性。
 
@@ -61,6 +61,10 @@ Release 页面同时提供 `SHA256.txt`，下载后可核对文件完整性。
 本项目基于 MIT 协议开源项目 batchPrintZWCAD 改造，按 MIT 协议保留原项目版权声明，详见 [LICENSE](LICENSE) 与 [LICENSE-batchPrintZWCAD.txt](LICENSE-batchPrintZWCAD.txt)。功能对标仅指功能层面，未使用任何第三方商业软件的代码与素材。
 
 ## 版本历史
+
+### v1.2.0
+
+广告按钮改红色醒目字体；保存路径加「收藏」（多个路径下拉直选）+「设为默认」（全局覆盖「源文件路径\PDF」规则）两个按钮；菜单/Ribbon 4 个批打按钮顺序重排为 文件(图框)→文件(通用)→纸张(图框)→纸张(通用)→单张；排序九宫格每个格子从 2×3（6 矩形）改为 3×3（9 矩形），并按 MSteel 9 张示意顺序重排。
 
 ### v1.1.9
 
