@@ -15,8 +15,8 @@
 
 按 CAD 版本下载对应压缩包：
 
-- `BPlot-v1.2.4-AutoCAD2020.zip`（AutoCAD 2020 及同代 R23.1）
-- `BPlot-v1.2.4-AutoCAD2018.zip`（AutoCAD 2018 及同代 R22.0）
+- `BPlot-v1.2.5-AutoCAD2020.zip`（AutoCAD 2020 及同代 R23.1）
+- `BPlot-v1.2.5-AutoCAD2018.zip`（AutoCAD 2018 及同代 R22.0）
 
 Release 页面同时提供 `SHA256.txt`，下载后可核对文件完整性。
 
@@ -61,6 +61,10 @@ Release 页面同时提供 `SHA256.txt`，下载后可核对文件完整性。
 本项目基于 MIT 协议开源项目 batchPrintZWCAD 改造，按 MIT 协议保留原项目版权声明，详见 [LICENSE](LICENSE) 与 [LICENSE-batchPrintZWCAD.txt](LICENSE-batchPrintZWCAD.txt)。功能对标仅指功能层面，未使用任何第三方商业软件的代码与素材。
 
 ## 版本历史
+
+### v1.2.5
+
+修复点击「图框信息库管理」导致 AutoCAD 闪退（根因：全图块参照逐个调用 `IsDynamicBlock` 创建/销毁原生动态块对象触发堆损坏，现改为仅匿名块才解析动态块、管理窗回显扫描完全不再调用动态块 API）；图框信息库管理打开后先立即显示清单，已有图框粉色回显改为空闲分块扫描，大图纸不再卡住；「关于」内点击开发者邮箱即可复制；「广告招商」占位点击改为复制开发者邮箱并浮窗提示；菜单与功能区在「检查更新」和「关于」之间新增「反馈」按钮（复制邮箱并弹窗提示）。
 
 ### v1.2.4
 
