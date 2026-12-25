@@ -15,8 +15,8 @@
 
 按 CAD 版本下载对应压缩包：
 
-- `BPlot-v1.1.7-AutoCAD2020.zip`（AutoCAD 2020 及同代 R23.1）
-- `BPlot-v1.1.7-AutoCAD2018.zip`（AutoCAD 2018 及同代 R22.0）
+- `BPlot-v1.1.8-AutoCAD2020.zip`（AutoCAD 2020 及同代 R23.1）
+- `BPlot-v1.1.8-AutoCAD2018.zip`（AutoCAD 2018 及同代 R22.0）
 
 Release 页面同时提供 `SHA256.txt`，下载后可核对文件完整性。
 
@@ -61,6 +61,10 @@ Release 页面同时提供 `SHA256.txt`，下载后可核对文件完整性。
 本项目基于 MIT 协议开源项目 batchPrintZWCAD 改造，按 MIT 协议保留原项目版权声明，详见 [LICENSE](LICENSE) 与 [LICENSE-batchPrintZWCAD.txt](LICENSE-batchPrintZWCAD.txt)。功能对标仅指功能层面，未使用任何第三方商业软件的代码与素材。
 
 ## 版本历史
+
+### v1.1.8
+
+批打窗口顶部提示条「立即升级」升级成功后自动收起；升级失败弹「升级不成功」并保留提示条，可直接重试。增量升级经评估暂不启用，继续保持整包升级。
 
 ### v1.1.7
 
