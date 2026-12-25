@@ -15,8 +15,8 @@
 
 按 CAD 版本下载对应压缩包：
 
-- `BPlot-v1.2.8-AutoCAD2020.zip`（AutoCAD 2020 及同代 R23.1）
-- `BPlot-v1.2.8-AutoCAD2018.zip`（AutoCAD 2018 及同代 R22.0）
+- `BPlot-v1.3.0-AutoCAD2020.zip`（AutoCAD 2020 及同代 R23.1）
+- `BPlot-v1.3.0-AutoCAD2018.zip`（AutoCAD 2018 及同代 R22.0）
 
 Release 页面同时提供 `SHA256.txt`，下载后可核对文件完整性。
 
@@ -62,6 +62,10 @@ Release 页面同时提供 `SHA256.txt`，下载后可核对文件完整性。
 本项目基于 MIT 协议开源项目 batchPrintZWCAD 改造，按 MIT 协议保留原项目版权声明，详见 [LICENSE](LICENSE) 与 [LICENSE-batchPrintZWCAD.txt](LICENSE-batchPrintZWCAD.txt)。功能对标仅指功能层面，未使用任何第三方商业软件的代码与素材。
 
 ## 版本历史
+
+### v1.3.0
+
+「关于」窗口去掉开源协议/基于两行，广告招商字号放大 1.5 倍；预览只准备当前图纸并复用布局 Regen 状态提速；修复框选红色图框外扩偏移，改为严格贴合打印窗口；状态栏广告位固定宽度不再被长状态文字挤压（悬停查看完整状态）；设置新增「界面字号」9~16 可调。
 
 ### v1.2.8
 
