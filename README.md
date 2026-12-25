@@ -4,7 +4,7 @@
 
 本仓库只提供**发行版下载与使用说明**，不包含源码。
 
-**开发者：Lch　联系邮箱：450577669@qq.com**
+**开发者：L　联系邮箱：tonightf9u@qq.com**
 
 ## 下载
 
@@ -15,17 +15,18 @@
 
 按 CAD 版本下载对应压缩包：
 
-- `BPlot-v1.2.7-AutoCAD2020.zip`（AutoCAD 2020 及同代 R23.1）
-- `BPlot-v1.2.7-AutoCAD2018.zip`（AutoCAD 2018 及同代 R22.0）
+- `BPlot-v1.2.8-AutoCAD2020.zip`（AutoCAD 2020 及同代 R23.1）
+- `BPlot-v1.2.8-AutoCAD2018.zip`（AutoCAD 2018 及同代 R22.0）
 
 Release 页面同时提供 `SHA256.txt`，下载后可核对文件完整性。
 
-## 安装（4 步）
+## 安装（一键，3 步）
 
 1. 把压缩包解压到任意固定目录，例如 `D:\BPlot`（不要放桌面或临时目录）。
-2. 双击 `scripts\安装.bat`，看到 `[OK]` 后按任意键关闭。
-3. 打开 AutoCAD，命令行输入 `NETLOAD`，选择 `D:\BPlot\plugin\acad2020\BPlot.dll`（2018 版选 `acad2018`）。
-4. 菜单栏出现「BP-批量打印」后，点一次「安装自动加载」，以后启动 CAD 自动加载。
+2. 双击 `scripts\安装.bat`，看到 `[OK]` 后按任意键关闭（自动复制文件并为 AutoCAD 2018 / 2020 写入自动加载）。
+3. 打开 AutoCAD（如安装时 CAD 正在运行，请先关闭再重开），菜单栏出现「BP-批量打印」即可使用。
+
+如脚本提示未检测到 AutoCAD 用户配置：先打开一次 AutoCAD 再重新运行 `scripts\安装.bat`；或手动 `NETLOAD` 选择 `plugin\acad2020\BPlot.dll`（2018 版选 `acad2018`），菜单出现后点一次「安装自动加载」。
 
 卸载：双击 `scripts\卸载.bat`。程序文件删除，`data` 目录（图框库与打印设置）保留。
 
@@ -61,6 +62,10 @@ Release 页面同时提供 `SHA256.txt`，下载后可核对文件完整性。
 本项目基于 MIT 协议开源项目 batchPrintZWCAD 改造，按 MIT 协议保留原项目版权声明，详见 [LICENSE](LICENSE) 与 [LICENSE-batchPrintZWCAD.txt](LICENSE-batchPrintZWCAD.txt)。功能对标仅指功能层面，未使用任何第三方商业软件的代码与素材。
 
 ## 版本历史
+
+### v1.2.8
+
+一键安装：`scripts\安装.bat` 复制文件后自动为 AutoCAD 2018/2020 写入自动加载注册表，打开 CAD 即自动加载，无需 NETLOAD 与手动点「安装自动加载」（`卸载.bat` 同步修复为正确清理所有版本自动加载键）；开发者署名改为 L、联系邮箱改为 tonightf9u@qq.com；两个批打窗口状态栏文字放大 1.15 倍（14→16.1），「广告招商」按钮文字与状态栏一致。
 
 ### v1.2.7
 
