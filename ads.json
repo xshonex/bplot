@@ -1,9 +1,44 @@
 {
-  "enabled": true,
-  "text": "XX结构设计软件 限时特惠",
-  "url": "https://cn.bing.com/",
-  "image": "https://gitee.com/xshonex/bplot/raw/main/ads/banner.png",
-  "tooltip": "测试广告素材：点击查看详情",
-  "startTime": "",
-  "endTime": ""
+  "ads": [
+    {
+      "slot": "test_text",
+      "enabled": true,
+      "text": "测试·纯文本广告",
+      "url": "",
+      "image": "",
+      "tooltip": "类型1：纯文本广告，点击占位（复制邮箱）",
+      "startTime": "",
+      "endTime": ""
+    },
+    {
+      "slot": "test_link",
+      "enabled": true,
+      "text": "测试·文本+链接",
+      "url": "https://cn.bing.com/",
+      "image": "",
+      "tooltip": "类型2：文本广告+跳转链接，点击打开浏览器",
+      "startTime": "",
+      "endTime": ""
+    },
+    {
+      "slot": "test_image",
+      "enabled": true,
+      "text": "",
+      "url": "",
+      "image": "banner.png",
+      "tooltip": "类型3：按钮内嵌图片广告，点击占位",
+      "startTime": "",
+      "endTime": ""
+    },
+    {
+      "slot": "test_image_popup",
+      "enabled": true,
+      "text": "",
+      "url": "",
+      "image": "banner.png",
+      "tooltip": "类型4：图片广告，点击弹窗看大图",
+      "startTime": "",
+      "endTime": ""
+    }
+  ]
 }
