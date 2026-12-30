@@ -1,9 +1,9 @@
 {
-  "enabled": false,
-  "text": "广告招商",
+  "enabled": true,
+  "text": "XX结构设计软件 限时特惠",
   "url": "https://cn.bing.com/",
-  "image": "",
-  "tooltip": "",
+  "image": "https://gitee.com/xshonex/bplot/raw/main/ads/banner.png",
+  "tooltip": "测试广告素材：点击查看详情",
   "startTime": "",
   "endTime": ""
 }
